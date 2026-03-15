@@ -1,0 +1,2 @@
+admin|1234|admin@restaurant.com|555-0123|Admin|2026-03-15 19:24:31
+Nrou|123456|nrou@gmail.com|7777777|Staff|2026-03-15 19:25:24
